@@ -4,6 +4,8 @@ A real 3D FPV quad simulator that runs **on your radio** as an EdgeTX Lua tool. 
 
 **[Play it in your browser](https://juricabi.github.io/sticktime/)** · **[Download for your radio](https://github.com/juricabi/sticktime/releases/latest)** · EdgeTX 2.11 or newer (the color version also runs on older EdgeTX) · free software, GPL-2.0
 
+**In the press:** [StickTime: This FPV Simulator Runs Directly on Your Radio, No Computer Needed!](https://oscarliang.com/sticktime-fpv-simulator/) on Oscar Liang's site (November 2026).
+
 | TX16S · race against AI pilots | TX16S · the Bando | TX16S · freestyle |
 |---|---|---|
 | ![Race with AI pilots](docs/tx16s-race.png) | ![Bando](docs/tx16s-bando.png) | ![Freestyle](docs/tx16s-freestyle.png) |
