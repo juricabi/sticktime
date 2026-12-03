@@ -93,7 +93,7 @@ Download `StickTime-<version>-sdcard.zip` from the [latest release](https://gith
 
 ## Faster firmware (optional)
 
-Stock EdgeTX runs a tool at most every 50 ms (20 fps) and shows each frame a cycle late. The [`fast-lua-20ms` prerelease](https://github.com/juricabi/edgetx/releases/tag/fast-lua-20ms) (EdgeTX `main` plus [`firmware/edgetx-fast-lua.patch`](firmware/edgetx-fast-lua.patch)) runs Lua tools every 20 ms with each frame going straight to the display and much faster drawing, for every color radio (`tx16s` for the TX16S and MkII, `tx16smk3` for the MK3). On the V12 that makes up to 50 fps and about 40 ms stick-to-screen. Test builds: back up your SD card first.
+Stock EdgeTX runs a tool at most every 50 ms (20 fps) and shows each frame a cycle late. The [`fast-lua-20ms` prerelease](https://github.com/juricabi/edgetx/releases/tag/fast-lua-20ms) (EdgeTX 3.0.0-rc1 with the changes of [`firmware/edgetx-fast-lua.patch`](firmware/edgetx-fast-lua.patch), which itself applies to EdgeTX `main`) runs Lua tools every 20 ms with each frame going straight to the display and much faster drawing, for every color radio (`tx16s` for the TX16S and MkII, `tx16smk3` for the MK3). On the V12 the same changes on EdgeTX `main` made up to 50 fps and about 40 ms stick-to-screen; the build on EdgeTX `main` of 13 November is kept on branch [`fast-lua-main-2026-11-13`](https://github.com/juricabi/edgetx/tree/fast-lua-main-2026-11-13). Test builds: back up your SD card first.
 
 <details>
 <summary>What the patch changes</summary>
